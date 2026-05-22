@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>复杂灾害级联关系辅助研判平台</title>
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div id="app-shell" class="platform-shell">
+      <header id="topbar" class="platform-topbar" aria-label="平台顶部导航"></header>
+      <div class="platform-body">
+        <aside id="left-rail" class="platform-left" aria-label="分析导航与控制"></aside>
+        <main id="main-stage" class="platform-main" aria-label="主分析视图"></main>
+        <aside id="right-rail" class="platform-right" aria-label="解释与证据面板"></aside>
+      </div>
+      <footer id="bottom-dock" class="platform-bottom" aria-label="时间与联动分析"></footer>
+    </div>
+
+    <script src="./app_data.js"></script>
+    <script src="./app.js"></script>
+  </body>
+</html>
